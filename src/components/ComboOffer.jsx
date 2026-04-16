@@ -128,7 +128,17 @@ export const ComboOffer = () => {
                 <span className="text-6xl md:text-7xl font-black text-slate-900 tracking-tighter">${comboOfferData.discountedPrice}</span>
               </div>
 
-              <button className="w-full sm:w-auto px-10 py-5 bg-brand hover:bg-brand-hover text-black font-extrabold rounded-2xl text-xl flex items-center justify-center gap-3 active:scale-95 transition-all shadow-xl shadow-brand/40 animate-glow">
+              <button 
+                onClick={() => {
+                  const message = `Assalomu aleykum, ${comboOfferData.title} plannerini harid qilmoqchiman`;
+                  const encodedMessage = encodeURIComponent(message);
+                  window.location.href = `tg://resolve?domain=Abdulloh_asrarov&text=${encodedMessage}`;
+                  setTimeout(() => {
+                    window.open(`https://t.me/Abdulloh_asrarov?text=${encodedMessage}`, '_blank');
+                  }, 500);
+                }}
+                className="w-full sm:w-auto px-10 py-5 bg-brand hover:bg-brand-hover text-black font-extrabold rounded-2xl text-xl flex items-center justify-center gap-3 active:scale-95 transition-all shadow-xl shadow-brand/40 animate-glow"
+              >
                 Hozir xarid qilish
                 <ArrowRight className="w-6 h-6" />
               </button>

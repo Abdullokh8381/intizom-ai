@@ -293,7 +293,18 @@ export const ProductCard = ({ product }) => {
             <span className="text-3xl font-extrabold text-slate-900">${product.price}</span>
           </div>
           
-          <button className="w-12 h-12 rounded-2xl bg-zinc-100 hover:bg-brand text-slate-700 hover:text-black flex items-center justify-center transition-all group-hover:shadow-md">
+          <button 
+            onClick={() => {
+              const message = `Assalomu aleykum, ${product.name} plannerini harid qilmoqchiman`;
+              const encodedMessage = encodeURIComponent(message);
+              // Try deep link first, then fallback to web link
+              window.location.href = `tg://resolve?domain=Abdulloh_asrarov&text=${encodedMessage}`;
+              setTimeout(() => {
+                window.open(`https://t.me/Abdulloh_asrarov?text=${encodedMessage}`, '_blank');
+              }, 500);
+            }}
+            className="w-12 h-12 rounded-2xl bg-zinc-100 hover:bg-brand text-slate-700 hover:text-black flex items-center justify-center transition-all group-hover:shadow-md"
+          >
             <ShoppingCart className="w-5 h-5" />
           </button>
         </div>
