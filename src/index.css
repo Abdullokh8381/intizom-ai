@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #3FEA58;
+  --color-brand-hover: #33C94B;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass {
+    /* Performance Optimized: Removed backdrop-blur as it causes lag on many devices */
+    @apply bg-white border border-zinc-200 shadow-sm;
+  }
+}
+
+body {
+  @apply bg-zinc-50 text-slate-800 antialiased selection:bg-brand selection:text-black;
+}
+
+/* Simplified pulse with opacity instead of box-shadow (much faster) */
+@keyframes glow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.02); }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* Mild shake animation for attention seeker */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
