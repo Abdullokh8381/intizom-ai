@@ -26,24 +26,24 @@ export const productsData = [
   {
     id: 3,
     name: "Weekly Task Tracker",
-    description: "Mashg'ulotlaringiz yuklamasini va progressni qayd qilib boring.",
+    description: "Haftalik vazifalarni rejalashtirish va ularning bajarilishini nazorat qilish uchun mukammal dushbord.",
     image: "/images/fitness_tracker.png",
     features: [
-      "Mashq turlari ma'lumotlar bazasi",
-      "Og'irlik va takroriylikni kuzatish",
-      "Oylik progress jadvali"
+      "Haftalik vizual reja",
+      "Vazifalar holati (Status)",
+      "Avtomatik hisobotlar"
     ],
     price: 12,
   },
   {
     id: 4,
     name: "Daily Task Productivity",
-    description: "To-do list, pomodoro taymer va maqsadlarni belgilash hammasi bir joyda.",
+    description: "Kunlik unumdorlikni oshirish uchun Eisenhower matritsasi va vazifalar ro'yxati.",
     image: "/images/productivity_hub.png",
     features: [
-      "Eisenhower matritsasi asosida",
-      "Vaqt sarfini vizualizatsiyasi",
-      "Oson va interaktiv boshqaruv"
+      "Eisenhower matritsasi",
+      "Vaqt sarfi tahlili",
+      "Interaktiv boshqaruv"
     ],
     price: 14,
   }
