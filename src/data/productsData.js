@@ -25,7 +25,7 @@ export const productsData = [
   },
   {
     id: 3,
-    name: "Fitness / Workout Log",
+    name: "Weekly Task Tracker",
     description: "Mashg'ulotlaringiz yuklamasini va progressni qayd qilib boring.",
     image: "/images/fitness_tracker.png",
     features: [
@@ -37,7 +37,7 @@ export const productsData = [
   },
   {
     id: 4,
-    name: "Daily Productivity Hub",
+    name: "Daily Task Productivity",
     description: "To-do list, pomodoro taymer va maqsadlarni belgilash hammasi bir joyda.",
     image: "/images/productivity_hub.png",
     features: [
